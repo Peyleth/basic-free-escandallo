@@ -6,7 +6,7 @@ Permite mantener ingredientes con precio de compra, crear productos con sus cant
 
 ## Origen del proyecto
 
-Este programa se hizo originalmente para ayudar a una tienda local de cookies de Málaga, [Las Delicias de Minoe](https://lasdeliciasdeminoe.com/), que no tenía una forma sencilla de saber cuánto costaba producir cada galleta.
+Este programa se hizo originalmente para ayudar a una tienda local de cookies de Málaga, [Las Delicias de mi Noe](https://lasdeliciasdeminoe.com/), que no tenía una forma sencilla de saber cuánto costaba producir cada galleta.
 
 La idea fue crear una herramienta muy, muy simple: sin coste, sin internet, sin cuentas, sin paneles complicados y pensada para que una repostera local sin experiencia en ordenadores pudiera usarla sin depender de nadie. Solo abrir el programa, meter ingredientes, recetas y precios, y ver el coste real por unidad.
 
