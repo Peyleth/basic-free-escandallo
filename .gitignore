@@ -22,6 +22,7 @@ dist/
 
 # Exports and local files
 *.csv
+!examples/*.csv
 *.log
 
 # Editors / OS
