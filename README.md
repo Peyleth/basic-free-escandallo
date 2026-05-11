@@ -14,6 +14,10 @@ La forma más sencilla para usuarios no técnicos es descargar el `.exe` desde l
 
 No requiere instalación. Al ejecutarlo, la aplicación crea su base de datos local en `DATOS/escandallo.sqlite`.
 
+## Captura
+
+![Escandallo Simple con ingredientes de ejemplo](docs/assets/escandallo-main.png)
+
 ## Caracteristicas
 
 - Gestion de ingredientes con unidad, cantidad de pack y precio de pack.
