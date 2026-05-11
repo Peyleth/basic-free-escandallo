@@ -4,7 +4,13 @@ Aplicación gratuita para calcular escandallos, costes por unidad y márgenes en
 
 Permite mantener ingredientes con precio de compra, crear productos con sus cantidades, calcular el coste total de una tanda, el coste por unidad y exportar el resultado a CSV.
 
-> Esta herramienta no representa el alcance completo de los desarrollos enterprise de Peyleth; es una utilidad gratuita creada para ayudar a pequeños negocios a controlar costes.
+## Origen del proyecto
+
+Este programa se hizo originalmente para ayudar a una tienda local de cookies de Málaga, [Las Delicias de Minoe](https://lasdeliciasdeminoe.com/), que no tenía una forma sencilla de saber cuánto costaba producir cada galleta.
+
+La idea fue crear una herramienta muy, muy simple: sin coste, sin internet, sin cuentas, sin paneles complicados y pensada para que una repostera local sin experiencia en ordenadores pudiera usarla sin depender de nadie. Solo abrir el programa, meter ingredientes, recetas y precios, y ver el coste real por unidad.
+
+Es una utilidad publicada como ayuda gratuita para pequeños negocios que necesitan controlar mejor sus costes. No representa el alcance completo de los desarrollos enterprise de Peyleth; es justo lo contrario: una herramienta pequeña, práctica y hecha para resolver un problema concreto de la forma más sencilla posible.
 
 ## Descargar para Windows
 
