@@ -1,8 +1,18 @@
 # Escandallo Simple
 
-Aplicacion local y gratuita para calcular escandallos de productos o recetas en Windows.
+Aplicación gratuita para calcular escandallos, costes por unidad y márgenes en pequeños negocios.
 
 Permite mantener ingredientes con precio de compra, crear productos con sus cantidades, calcular el coste total de una tanda, el coste por unidad y exportar el resultado a CSV.
+
+> Esta herramienta no representa el alcance completo de los desarrollos enterprise de Peyleth; es una utilidad gratuita creada para ayudar a pequeños negocios a controlar costes.
+
+## Descargar para Windows
+
+La forma más sencilla para usuarios no técnicos es descargar el `.exe` desde la página de releases:
+
+[Descargar última versión](https://github.com/Peyleth/basic-free-escandallo/releases/latest)
+
+No requiere instalación. Al ejecutarlo, la aplicación crea su base de datos local en `DATOS/escandallo.sqlite`.
 
 ## Caracteristicas
 
@@ -27,7 +37,7 @@ DATOS/escandallo.sqlite
 
 Esa carpeta esta excluida del repositorio para no publicar datos personales, precios reales, recetas privadas ni historicos locales.
 
-## Ejecutar desde codigo fuente
+## Ejecutar desde código fuente
 
 Requisitos:
 
@@ -42,7 +52,7 @@ python -m venv .venv
 python escandallo.py
 ```
 
-No hace falta instalar paquetes con `pip`: la aplicacion usa solo la biblioteca estandar de Python.
+No hace falta instalar paquetes con `pip`: la aplicación usa solo la biblioteca estándar de Python.
 
 ## Crear un ejecutable para Windows
 
@@ -53,7 +63,9 @@ pip install pyinstaller
 pyinstaller EscandalloSimple.spec
 ```
 
-El ejecutable se generara en `dist/`.
+El ejecutable se generará en `dist/`.
+
+Consulta [docs/WINDOWS_BUILD.md](docs/WINDOWS_BUILD.md) para el flujo completo de empaquetado y publicación.
 
 Antes de publicar o compartir el proyecto, no subas estas carpetas:
 
@@ -79,7 +91,7 @@ Ejemplos de unidades:
 
 ## Publicar en GitHub
 
-Este proyecto esta preparado para publicarse sin datos locales. Si el repositorio esta vacio, el flujo habitual es:
+Este proyecto está preparado para publicarse sin datos locales. Si el repositorio está vacío, el flujo habitual es:
 
 ```bat
 git init
