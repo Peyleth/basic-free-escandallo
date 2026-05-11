@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local app data
+DATOS/
+*.sqlite
+*.sqlite3
+*.db
+
+# PyInstaller
+build/
+dist/
+*.exe
+*.spec.bak
+
+# Exports and local files
+*.csv
+*.log
+
+# Editors / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
